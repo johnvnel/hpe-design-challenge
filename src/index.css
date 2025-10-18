@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --site-black: #111111;
+  --site-lime: #e9f03f;
+}
+
+body{
+  font-family: 'Urbanist', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.hero-highlight {
+  background: linear-gradient(90deg, rgba(233,240,63,0.95) 0%, rgba(233,240,63,0.95) 100%);
+  display: inline-block;
+  padding: 0 0.45rem;
+}
